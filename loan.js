@@ -4,7 +4,7 @@ const loancheck=()=>{
     const salary=document.getElementById("salary").value;
     const msg=document.getElementById("msg");
     let loanstatus="";
-    if(cibil > 800 && salary > 60000){
+    if(cibil > 800 && salary > 65000){
         loanstatus="You are Eliglible for 20 lakhs loan";
     }else if(cibil > 780 && salary > 55000){
         loanstatus="You are Eliglible for 15 lakhs loan";
